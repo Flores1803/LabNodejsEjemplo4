@@ -1,0 +1,31 @@
+
+### GET - Todos los usuarios
+GET http://localhost:3001/usuarios
+
+###
+
+### GET - Usuario por ID
+GET http://localhost:3001/usuarios/1
+
+###
+
+### POST - Crear usuario
+POST http://localhost:3001/usuarios
+Content-Type: application/json
+
+{
+    "nombre": "Maria"
+}
+
+###
+### PUT - Actualizar usuario
+PUT http://localhost:3001/usuarios/3
+Content-Type: application/json
+
+{
+    "nombre": "Juana"
+}
+
+###
+### DELETE - Eliminar usuario
+DELETE http://localhost:3001/usuarios/2
